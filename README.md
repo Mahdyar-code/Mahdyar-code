@@ -4,7 +4,7 @@
 
 ### Welcome to my GitHub page!
 
-*Curious mind • Python & Django learner • Building one project at a time*
+*Curious mind • Python & Django learner • Machine learning • Building one project at a time*
 
 [![Profile views](https://komarev.com/ghpvc/?username=Mahdyar-code&style=flat&color=7cdb9b)](https://github.com/Mahdyar-code)
 
@@ -16,7 +16,7 @@
 
 - 🐍 Learning **Python** and **Django**
 - 🤖 Currently working on and learning **Machine Learning**
-- 🧠 Interested in **Artificial Intelligence** and **databases**
+- 🧠 Interested in **Artificial Intelligence** and **DataScience**
 - 🛠️ Exploring how ideas become useful web projects
 - 📚 Always learning, experimenting, and improving
 - 🤝 Happy to connect with fellow learners and developers
