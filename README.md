@@ -15,6 +15,8 @@
 ## 🌱 A little about me
 
 - 🐍 Learning **Python** and **Django**
+- 🤖 Currently working on and learning **Machine Learning**
+- 🧠 Interested in **Artificial Intelligence** and **databases**
 - 🛠️ Exploring how ideas become useful web projects
 - 📚 Always learning, experimenting, and improving
 - 🤝 Happy to connect with fellow learners and developers
@@ -25,6 +27,7 @@
 
 ![Python](https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-learning-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-learning-7cdb9b?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-building-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
